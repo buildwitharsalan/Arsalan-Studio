@@ -1,0 +1,6 @@
+{
+  "name": "ARSALAN — AI Automation Studio",
+  "description": "AI Automation Agency portfolio, interactive live demo center with independent workflow assistants, client portal, and secure admin studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
